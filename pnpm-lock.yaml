@@ -42,8 +42,8 @@ importers:
         specifier: ^9.0.2
         version: 9.0.2
       nodemailer:
-        specifier: ^6.9.13
-        version: 6.9.14
+        specifier: ^10.1.4
+        version: 10.6.10
       pg:
         specifier: ^8.12.0
         version: 8.12.0
@@ -1097,9 +1097,9 @@ packages:
       '@types/pg':
         optional: true
 
-  nodemailer@6.9.14:
-    resolution: {integrity: sha512-Dobp/ebDKBvz91sbtRKhcznLThrKxKt97GI2FAlAyy+fk19j73Uz3sBXolVtmcXjaorivqsbbbjDY+Jkt4/bQA==}
-    engines: {node: '>=6.0.0'}
+  nodemailer@10.6.10:
+    resolution: {integrity: sha512-/KBL4vgOhNpd+PHMs/OgZlRE/wcuMi1yQGqL4vewNNqmDxmnHF4QIx7fTdNEOsTpF/HWQPFVvuekno2YQNfA2Q==}
+    engines: {node: '>=20.0.0'}
 
   nopt@5.0.0:
     resolution: {integrity: sha512-Tbj67rffqceeLpcRXrT7vKAN8CwfPeIBgM7E6iBkmKLV7bEMwpGgYLGv0jACUsECaa/vuxP0IjEont6umdMgtQ==}
@@ -2221,7 +2221,7 @@ snapshots:
     optionalDependencies:
       '@types/pg': 8.11.6
 
-  nodemailer@6.9.14: {}
+  nodemailer@10.6.10: {}
 
   nopt@5.0.0:
     dependencies:
