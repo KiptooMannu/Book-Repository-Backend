@@ -13,7 +13,7 @@ importers:
         version: 1.11.4
       '@hono/zod-validator':
         specifier: ^0.2.2
-        version: 0.2.2(hono@4.4.8)(zod@3.23.8)
+        version: 0.2.2(hono@4.13.16)(zod@3.23.8)
       '@neondatabase/serverless':
         specifier: ^0.9.3
         version: 0.9.3
@@ -36,8 +36,8 @@ importers:
         specifier: ^4.19.2
         version: 4.19.2
       hono:
-        specifier: ^4.4.5
-        version: 4.4.8
+        specifier: ^4.13.16
+        version: 4.13.16
       jsonwebtoken:
         specifier: ^9.0.2
         version: 9.0.2
@@ -944,9 +944,9 @@ packages:
     resolution: {integrity: sha512-0hJU9SCPvmMzIBdZFqNPXWa6dqh7WdH0cII9y+CyS8rG3nL48Bclra9HmKhVVUHyPWNH5Y7xDwAB7bfgSjkUMQ==}
     engines: {node: '>= 0.4'}
 
-  hono@4.4.8:
-    resolution: {integrity: sha512-eewnSgTzdWgFVn97kPV24h+9UVNUQ+9mj6IRxr7dBseTaTBSHtFo/T/vRNcqJkQFysVoXyecflr3Xe/fdvzEpQ==}
-    engines: {node: '>=16.0.0'}
+  hono@4.13.16:
+    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+    engines: {node: '>=16.9.0'}
 
   http-errors@2.0.0:
     resolution: {integrity: sha512-FtwrG/euBzaEjYeRqOgly7G0qviiXoJWnvEH2Z1plBdXgbyjv34pHTSb9zoeHMyDy33+DWy5Wt9Wo+TURtOYSQ==}
@@ -1621,9 +1621,9 @@ snapshots:
 
   '@hono/node-server@1.11.4': {}
 
-  '@hono/zod-validator@0.2.2(hono@4.4.8)(zod@3.23.8)':
+  '@hono/zod-validator@0.2.2(hono@4.13.16)(zod@3.23.8)':
     dependencies:
-      hono: 4.4.8
+      hono: 4.13.16
       zod: 3.23.8
 
   '@mapbox/node-pre-gyp@1.0.11(encoding@0.1.13)':
@@ -2086,7 +2086,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@4.4.8: {}
+  hono@4.13.16: {}
 
   http-errors@2.0.0:
     dependencies:
